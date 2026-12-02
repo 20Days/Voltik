@@ -360,5 +360,5 @@ hash = "c906ced020f34952105f7a77cab5a546cc0bf643885656fad3b76b5788a1b5f2"
 metafile = true
 
 [[files]]
-file = "mods/villagerslavery-1.13.jar"
-hash = "637d5f0fba4e6b2f75a556f3ad41812e049292788dbfaedc9f2d0dfab39084b2"
+file = "mods/villagerslavery-1.13.4.jar"
+hash = "3157eb1eb8e36917c274cc6b31a4203c111f62b81b2b12690fc96d816be91d61"
